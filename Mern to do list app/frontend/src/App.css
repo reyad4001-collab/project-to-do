@@ -1,0 +1,131 @@
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #c9792a, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px 20px;
+ 
+}
+/* App container */
+.app {
+  background-color: #773c3c;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  margin-left: 0px;
+  display: inline-grid;
+  box-shadow: 10px 10px 20px  rgba(188, 241, 101, 0.993);
+  text-align: center;
+}
+
+/* Title */
+.app h1 {
+  margin-bottom: 1.5rem;
+  color: #292222;
+}
+.app h2 {
+  margin-bottom: 1.5rem;
+  color: #ebebeb;
+}
+
+/* Input section */
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: 2px solid #29b959;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.todo-input input:focus {
+  border-color: #3080db;
+}
+
+.todo-input button {
+  padding: 0.6rem 1.2rem;
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.todo-input button:hover {
+  background-color: #005fd1;
+}
+
+/* To-do list */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.todo-list li {
+  background-color: #1febe0;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.todo-list li:hover {
+  background-color: #29b959;
+}
+
+.todo-list li button {
+  background-color: #000000;
+  border: none;
+  color: white;
+  padding: 0.3rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.todo-list li button:hover {
+  background-color: #ffde21;
+  color:#000000
+}
+.page-container {
+  text-align: center;
+  background: rgb(0, 0, 0); /* full background */
+  min-height: 100vh;
+  padding-top: 20px;
+}
+
+.outside-text {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #ffffff;
+}
+
+.outside-subtext {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #666;
+}
